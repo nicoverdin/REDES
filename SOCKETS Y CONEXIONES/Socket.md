@@ -1,0 +1,1 @@
+Los procesos en diferentes sistemas intercambian mensajes a través de la red utilizando "sockets". Un socket actúa como una "puerta" o "enchufe". La aplicación (controlada por el desarrollador) saca el mensaje por esa puerta y confía en la infraestructura de transporte del SO para llevarlo a su destino.

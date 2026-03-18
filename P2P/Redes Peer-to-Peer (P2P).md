@@ -1,0 +1,4 @@
+- [[Conceptos Básicos y Operaciones P2P]]
+- [[Distribución C-S vs. P2P y Arquitectura Centralizada]]
+- [[Redes Descentralizadas No Estructuradas]]
+- [[Redes Descentralizadas Estructuradas]]

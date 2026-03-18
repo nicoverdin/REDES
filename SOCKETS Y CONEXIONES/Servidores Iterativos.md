@@ -1,0 +1,1 @@
+Son servidores mono-hilo o mono-proceso. Atienden a un cliente, terminan con él y pasan al siguiente. No pueden atender a más de un proceso a la vez, por lo que solo son útiles durante fases de desarrollo.

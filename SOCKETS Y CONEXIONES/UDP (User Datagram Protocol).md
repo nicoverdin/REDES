@@ -1,0 +1,2 @@
+- **Características:** Es un servicio de transmisión **no confiable** (los datagramas pueden perderse o llegar desordenados) y **no orientado a conexión** (puede empezar a enviar datos inmediatamente).
+- **Programación:** El servidor simplemente asocia un socket a un puerto (*bind*) y lee lo que le llegue (*recvfrom*). El cliente crea un socket y envía el datagrama especificando manualmente la IP y el puerto de destino en cada envío (*sendto*).

@@ -1,0 +1,5 @@
+1. **El Anillo:** Los nodos se colocan en un anillo lógico ordenados por su *node_id*.
+2. **Almacenamiento:** Un archivo con clave K se guarda en el primer nodo cuyo *node_id* sea igual o inmediatamente superior a K (su nodo "sucesor").
+3. **Búsqueda lenta:** Si preguntas al vecino de al lado consecutivamente hasta dar la vuelta al anillo, es lentísimo.
+4. **Búsqueda rápida (Fingers):** Para atajar, cada nodo guarda una pequeña tabla de enrutamiento llamada "Fingers". Esta tabla guarda punteros a nodos que están a distancias exponenciales. Esto permite saltar enormes trozos del anillo en un solo paso, haciendo la búsqueda super eficiente.
+5. **Gestión de nodos (*stabilize*):** Como los nodos entran y salen continuamente, el protocolo ejecuta en segundo plano una función que actualiza quién es el predecesor y sucesor de cada uno para que el anillo no se rompa.

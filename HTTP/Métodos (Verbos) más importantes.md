@@ -1,0 +1,3 @@
+- **GET:** Pide un recurso. (Los parámetros van a la vista en la URL, ojo con seguridad).
+- **POST:** Envía datos al servidor de forma oculta en el **cuerpo** del mensaje (ideal para formularios o contraseñas).
+- **HEAD:** Pide solo las cabeceras de un recurso, sin descargarlo entero.

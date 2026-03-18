@@ -1,0 +1,3 @@
+- El servidor te envía una cabecera **set-cookie: ID_123**.
+- Tu navegador guarda esa cookie y la reenvía automáticamente en cada futura petición a ese dominio.
+- **Problema:** El servidor tiene que buscar ese **ID_123** en su Base de Datos en cada petición para saber quién eres. Esto consume muchos recursos. Además, son un problema de privacidad (rastreo publicitario).

@@ -1,0 +1,1 @@
+Internet es una "red de redes" que conecta millones de dispositivos (ordenadores, servidores, IoT) mediante infraestructura de routers, switches y enlaces de comunicaciones (fibra, radio, satélite). Toda la comunicación está gobernada por **protocolos**, que definen el formato, el orden de los mensajes enviados y las acciones a realizar cuando se reciben.

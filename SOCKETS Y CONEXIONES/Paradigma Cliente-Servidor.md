@@ -1,0 +1,2 @@
+- **Servidor:** Es una máquina siempre disponible, con una IP permanente y ubicada normalmente en centros de datos.
+- **Cliente:** Se conecta de forma intermitente, suele tener IP dinámica y no se comunica directamente con otros clientes.

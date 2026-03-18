@@ -1,0 +1,4 @@
+- Es la solución moderna (ideal para APIs y sistemas IoT).
+- En lugar de guardar la sesión en la base de datos, el servidor emite un Token JWT **firmado criptográficamente** que contiene todos tus permisos y datos.
+- Tu envías ese token en la cabecera.
+- **Ventaja clave:** Es *Stateless* (sin estado). El servidor no necesita mirar su Base de Datos; solo verifica que la firma criptográfica del token sea válida usando su CPU.

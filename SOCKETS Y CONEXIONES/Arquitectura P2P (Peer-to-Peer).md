@@ -1,0 +1,1 @@
+Alternativa donde todos los nodos son iguales (actúan como clientes y servidores a la vez). Es descentralizada y tiene alta disponibilidad, pero la gestión de los nodos es mucho más compleja.

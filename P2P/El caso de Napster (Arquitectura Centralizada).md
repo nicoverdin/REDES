@@ -1,0 +1,3 @@
+Fue la primera red P2P. La transferencia de archivos era descentralizada. Sin embargo, la **búsqueda de información era centralizada**: todos tenían que preguntar al servidor central de Napster *"¿Quién tiene x archivo?"*.
+
+**Problema:** Al tener un servidor central, tenía un punto único de fallo, rendimiento limitado y, sobre todo, eran legalmente responsables de saber qué se compartía (por eso los cerraron en 2002).

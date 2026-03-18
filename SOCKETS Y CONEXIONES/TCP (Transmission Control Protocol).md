@@ -1,0 +1,3 @@
+- **Características:** Servicio **confiable** y **orientado a conexión**. Requiere un establecimiento previo de conexión antes de enviar datos. Además, incluye control de flujo (para no saturar al receptor) y control de congestión (para no saturar la red).
+- **Programación:** El flujo es más complejo. El servidor crea un socket y espera (*listen*) y se bloquea en *accept*. El cliente usa *connect* para iniciar el contacto.
+- **Concepto Clave:** Cuando llega una conexión al servidor TCP, el método *accept* **crea un nuevo socket** dedicado exclusivamente para comunicarse con ese cliente. El socket original sigue escuchando a la espera de nuevos clientes.

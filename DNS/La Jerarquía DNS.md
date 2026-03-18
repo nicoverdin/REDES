@@ -1,0 +1,3 @@
+1. **Servidores Raíz (Root Servers):** Son la cúspide. Solo hay 13 direcciones IP lógicas en el mundo (aunque están replicadas físicamente cientos de veces). Su única misión es saber las IPs de los servidores a siguiente nivel (los TLDs). Son el último recurso si no se sabe a quién preguntar.
+2. **Servidores TLD (Top Level Domains):** Gestionan lo dominios de alto nivel. Ellos conocen las IPs de los servidores primarios que han registrado nombres bajo su terminación.
+3. **Servidores Primarios (Authoritative Servers):** Son los servidores finales que pertenecen a una organización. Almacenan direcciones IP reales de los hosts de su dominio.
